@@ -1,0 +1,24 @@
+# Ontology
+
+There are a number of alternative ontologies available. Ideally the model should make use of more than one ontology in order to facilitate reuse.
+
+## General Notes
+
+Eric Lease Morgan's [Linked Archival Metadata](http://sites.tufts.edu/liam/) ebook includes [visualizations of a few relevant ontologies](http://sites.tufts.edu/liam/2014/03/30/models/).
+
+Silvia Mazzini suggests a combination of ontologies:
+*[The Organization Ontology](http://www.w3.org/TR/vocab-org/) for agencies.
+*[OAD](http://labs.regesta.com/progettoReload/wp-content/uploads/2013/08/oadNew.html), explicitly based on ISAD and EAD, with an [example of use](http://lod.xdams.org/reload/oad/uod/IT-ER-IBC-037032-001-001) for series.
+*Possibly the [GoodRelations ontology's BusinessFunction class](http://purl.org/goodrelations/v1#BusinessFunction) for functions.
+
+## CIDOC-CRM
+
+This is a high level "cultural heritage" ontology from the museum sector. Used in a number of projects, and supported by a community of practice. The [Erlangen CRM](http://lov.okfn.org/dataset/lov/vocabs/ecrm) is an expression of the ontology in OWL.
+
+## AGLS
+
+AGLS is an Australian Government metadata standard which has some applicability. It can be expressed in RDF according to an [RDF Schema for AGLS](http://www.agls.gov.au/schemas/rdfs/)], according to official [guidelines for using AGLS in RDF](http://www.agls.gov.au/pdf/Guide%20to%20expressing%20AGLS%20metadata%20in%20RDF%20v1.0.PDF). However, as Karna O'Dea stressed in a private email "AGLS is discovery metadata and is  based on the item or resource so you can find it". It does not model the relationships between related contextual entities such as agencies and functions.
+
+
+
+
