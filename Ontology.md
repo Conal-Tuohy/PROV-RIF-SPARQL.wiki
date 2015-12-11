@@ -2,9 +2,9 @@ There are a number of alternative ontologies available. Ideally the model should
 
 ## General Notes
 
-Eric Lease Morgan's [Linked Archival Metadata](http://sites.tufts.edu/liam/) ebook includes [visualizations of a few relevant ontologies](http://sites.tufts.edu/liam/2014/03/30/models/).
+Eric Lease Morgan's [Linked Archival Metadata](http://sites.tufts.edu/liam/) ebook includes [visualizations of a few relevant ontologies](http://sites.tufts.edu/liam/2014/03/30/models/) and a list of related ontologies ["RDF ontologies for archival descriptions"](http://sites.tufts.edu/liam/2014/01/18/ontologies/).
 
-Silvia Mazzini suggests a combination of ontologies:
+Silvia Mazzini (via private email) suggests a combination of ontologies:
 *[The Organization Ontology](http://www.w3.org/TR/vocab-org/) for agencies.
 *[OAD](http://labs.regesta.com/progettoReload/wp-content/uploads/2013/08/oadNew.html), explicitly based on ISAD and EAD, with an [example of use](http://lod.xdams.org/reload/oad/uod/IT-ER-IBC-037032-001-001) for series.
 *Possibly the [GoodRelations ontology's BusinessFunction class](http://purl.org/goodrelations/v1#BusinessFunction) for functions.
