@@ -4,7 +4,7 @@ This project is a metadata publishing gateway which takes metadata in RIF-CS for
 
 ## SPARQL database
 
-Fuseki is the SPARQL database which stores RDF graphs and executes SPARQL queries over the aggregated data.
+[[Fuseki]] is the SPARQL database which stores RDF graphs and executes SPARQL queries over the aggregated data.
 
 ## XProc interpreter
 
