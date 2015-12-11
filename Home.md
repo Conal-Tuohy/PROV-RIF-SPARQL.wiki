@@ -12,4 +12,4 @@ XMLCalabash is the XProc interpreter which executes the metadata processing pipe
 
 ## Ontology
 
-The [ontology] is the RDF-based data model into which the RIF-CS data are converted.
+The [[ontologies|Ontology]] are the RDF-based data models into which the RIF-CS data are converted.
