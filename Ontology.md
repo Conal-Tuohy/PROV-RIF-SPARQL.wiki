@@ -1,5 +1,3 @@
-# Ontology
-
 There are a number of alternative ontologies available. Ideally the model should make use of more than one ontology in order to facilitate reuse.
 
 ## General Notes
@@ -17,7 +15,7 @@ This is a high level "cultural heritage" ontology from the museum sector. Used i
 
 ## AGLS
 
-AGLS is an Australian Government metadata standard which has some applicability. It can be expressed in RDF according to an [RDF Schema for AGLS](http://www.agls.gov.au/schemas/rdfs/)], according to official [guidelines for using AGLS in RDF](http://www.agls.gov.au/pdf/Guide%20to%20expressing%20AGLS%20metadata%20in%20RDF%20v1.0.PDF). However, as Karna O'Dea stressed in a private email "AGLS is discovery metadata and is  based on the item or resource so you can find it". It does not model the relationships between related contextual entities such as agencies and functions.
+AGLS is an Australian Government metadata standard which has some applicability. There is an [RDF Schema for AGLS](http://www.agls.gov.au/schemas/rdfs/) and [guidelines for encoding AGLS in RDF](http://www.agls.gov.au/pdf/Guide%20to%20expressing%20AGLS%20metadata%20in%20RDF%20v1.0.PDF). However, as Karna O'Dea stressed in a private email "AGLS is discovery metadata and is  based on the item or resource so you can find it", and does not model the relationships between related contextual entities such as agencies and functions.
 
 
 
