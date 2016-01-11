@@ -17,6 +17,12 @@ This is a high level "cultural heritage" ontology from the museum sector. Used i
 
 AGLS is an Australian Government metadata standard which has some applicability. There is an [RDF Schema for AGLS](http://www.agls.gov.au/schemas/rdfs/) and [guidelines for encoding AGLS in RDF](http://www.agls.gov.au/pdf/Guide%20to%20expressing%20AGLS%20metadata%20in%20RDF%20v1.0.PDF). However, as Karna O'Dea stressed in a private email "AGLS is discovery metadata and is  based on the item or resource so you can find it", and does not model the relationships between related contextual entities such as agencies and functions.
 
+## AGLDWG
+
+The Australian Government Linked Data Working Group is developing an ontology for datasets. The precise scope and rationale is unclear, but it merits investigation.
+
+[AGLDW on GitHub](https://github.com/AGLDWG/TR/)
+
 ## Political Roles Ontology
 
 Agency functions could also be represented according to the [Political Roles Ontology](http://speroni.web.cs.unibo.it/publications/daquino-2014-political-roles-ontology.pdf)
