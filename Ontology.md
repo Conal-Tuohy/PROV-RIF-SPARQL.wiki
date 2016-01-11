@@ -11,7 +11,7 @@ Silvia Mazzini (via private email) suggests a combination of ontologies:
 
 ## CERIF
 
-[EuroCRIS](http://eurocris.org/)'s CERIF (Common European Research Information Format) is a data model built with XML, but also apparently can be expressed in RDF, according to [CERIF Linked Data]https://code.google.com/p/cerif-linked-data/) Google Code repository. The ontology is available here: https://code.google.com/p/cerif-linked-data/source/browse/trunk/spec/cerif/cerif.rdf but it's not clear how official or how widely used it is. NB at one time the ontology was available on the EuroCRIS site at http://www.eurocris.org/ontologies/cerif/1.3 but is now missing. 
+[EuroCRIS](http://eurocris.org/)'s CERIF (Common European Research Information Format) is a data model built with XML, but also apparently can be expressed in RDF, according to [CERIF Linked Data](https://code.google.com/p/cerif-linked-data/) Google Code repository. The ontology is available here: https://code.google.com/p/cerif-linked-data/source/browse/trunk/spec/cerif/cerif.rdf but it's not clear how official or how widely used it is. NB at one time the ontology was available on the EuroCRIS site at http://www.eurocris.org/ontologies/cerif/1.3 but is now missing. 
 
 ## CIDOC-CRM
 
