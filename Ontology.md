@@ -9,6 +9,10 @@ Silvia Mazzini (via private email) suggests a combination of ontologies:
 * [OAD](http://labs.regesta.com/progettoReload/wp-content/uploads/2013/08/oadNew.html), explicitly based on ISAD and EAD, with an [example of use](http://lod.xdams.org/reload/oad/uod/IT-ER-IBC-037032-001-001) for series.
 * Possibly the [GoodRelations ontology's BusinessFunction class](http://purl.org/goodrelations/v1#BusinessFunction) for functions.
 
+## CERIF
+
+[EuroCRIS](http://eurocris.org/)'s CERIF (Common European Research Information Format) is a data model built with XML, but also apparently can be expressed in RDF, according to [CERIF Linked Data]https://code.google.com/p/cerif-linked-data/) Google Code repository. The ontology is available here: https://code.google.com/p/cerif-linked-data/source/browse/trunk/spec/cerif/cerif.rdf but it's not clear how official or how widely used it is. NB at one time the ontology was available on the EuroCRIS site at http://www.eurocris.org/ontologies/cerif/1.3 but is now missing. 
+
 ## CIDOC-CRM
 
 This is a high level "cultural heritage" ontology from the museum sector. Used in a number of projects, and supported by a community of practice. The [Erlangen CRM](http://lov.okfn.org/dataset/lov/vocabs/ecrm) is an expression of the ontology in OWL.
