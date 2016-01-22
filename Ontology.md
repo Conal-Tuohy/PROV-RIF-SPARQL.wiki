@@ -1,4 +1,8 @@
-There are a number of alternative ontologies available. Ideally the model should make use of more than one ontology in order to facilitate reuse.
+## RIF-CS republished as CIDOC-CRM RDF
+
+At present, the RIF-CS data is mapped to a single ontology - the Erlangen OWL version of CIDOC-CRM.
+
+There are a number of additional ontologies which it might be useful to express the data in, most obviously for contributing to different resource discovery layers.
 
 ## General Notes
 
