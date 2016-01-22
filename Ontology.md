@@ -9,6 +9,16 @@ Silvia Mazzini (via private email) suggests a combination of ontologies:
 * [OAD](http://labs.regesta.com/progettoReload/wp-content/uploads/2013/08/oadNew.html), explicitly based on ISAD and EAD, with an [example of use](http://lod.xdams.org/reload/oad/uod/IT-ER-IBC-037032-001-001) for series.
 * Possibly the [GoodRelations ontology's BusinessFunction class](http://purl.org/goodrelations/v1#BusinessFunction) for functions.
 
+Arif Shaon (via private email) provides the following:
+
+>At UNSW Library, we have used a combination of the following ontologies to describe a number of key concepts, >including datasets, parties, projects, research methodology and research data management plans:
+> * ANDS VITRO ontology (official link http://eresearch.griffith.edu.au/ANDS/vitro/ANDS-VITRO.owl appears to be broken; our local copy can be downloaded from https://dl.dropboxusercontent.com/u/100966680/ms21/ANDS-VITRO.owl)
+> * Open Provenance Model (http://openprovenance.org/model/opmo)
+
+And also:
+
+>PREMIS, which we use for recording preservation metadata about our digital objects. As for describing research data and the associated research processes, CIDOC CRM is deemed too  complex for our use cases, and other metadata standards, such as Data Documentation Initiative (DDI) that has had wide adoption in various scientific communities, may be considered more efficient.  The Science and Technology Facilities Council (STFC), one of the 7 research councils in the UK, has adopted several DDI concepts to describe scientific workflows pertinent to its research partners that include University of Oxford and CERN. The STFC metadata model is described in http://www.ijdc.net/index.php/ijdc/article/viewFile/149/211
+
 ## CERIF
 
 [EuroCRIS](http://eurocris.org/)'s CERIF (Common European Research Information Format) is a data model built with XML, but also apparently can be expressed in RDF, according to [CERIF Linked Data](https://code.google.com/p/cerif-linked-data/) Google Code repository. The ontology is available here: https://code.google.com/p/cerif-linked-data/source/browse/trunk/spec/cerif/cerif.rdf but it's not clear how official or how widely used it is. NB at one time the ontology was available on the EuroCRIS site at http://www.eurocris.org/ontologies/cerif/1.3 but is now missing. 
