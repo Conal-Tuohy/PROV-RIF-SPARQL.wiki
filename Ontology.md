@@ -11,13 +11,19 @@ Silvia Mazzini (via private email) suggests a combination of ontologies:
 
 Arif Shaon (via private email) provides the following:
 
->At UNSW Library, we have used a combination of the following ontologies to describe a number of key concepts, >including datasets, parties, projects, research methodology and research data management plans:
+>At UNSW Library, we have used a combination of the following ontologies to describe a number of key concepts, including datasets, parties, projects, research methodology and research data management plans:
 > * ANDS VITRO ontology (official link http://eresearch.griffith.edu.au/ANDS/vitro/ANDS-VITRO.owl appears to be broken; our local copy can be downloaded from https://dl.dropboxusercontent.com/u/100966680/ms21/ANDS-VITRO.owl)
 > * Open Provenance Model (http://openprovenance.org/model/opmo)
 
-And also:
+And also...
 
 >PREMIS, which we use for recording preservation metadata about our digital objects. As for describing research data and the associated research processes, CIDOC CRM is deemed too  complex for our use cases, and other metadata standards, such as Data Documentation Initiative (DDI) that has had wide adoption in various scientific communities, may be considered more efficient.  The Science and Technology Facilities Council (STFC), one of the 7 research councils in the UK, has adopted several DDI concepts to describe scientific workflows pertinent to its research partners that include University of Oxford and CERN. The STFC metadata model is described in http://www.ijdc.net/index.php/ijdc/article/viewFile/149/211
+
+DDI's XML schema defines > 1000 elements and > 500 types. So the RIF-CS dataset we have occupies only a small fraction of that semantic space. Much of the model that deals with scientific experiments and parameters is out of scope. The high level entities in the model do have an obvious mapping to RIF-CS, where government agencies, with their statutory functions and archival record collections, can be construed to be research agencies with research programs producing scientific datasets. 
+
+What value in adopting the schema for interoperability with or reuse of scientific research data facilities? for contributing to scientific data resource discovery layers? for providing to data repositories as ingest manifests (i.e. as metadata in a SIP) pointing to online resources (assuming there were digitised collections)?
+
+
 
 ## CERIF
 
@@ -26,6 +32,8 @@ And also:
 ## CIDOC-CRM
 
 This is a high level "cultural heritage" ontology from the museum sector. Used in a number of projects, and supported by a community of practice. The [Erlangen CRM](http://lov.okfn.org/dataset/lov/vocabs/ecrm) is an expression of the ontology in OWL.
+
+The CIDOC model includes the museological conceptions of collections and curation, provenance, and description by function, making it a good fit for the shape of PROV's data which is similarly conceived according to an archival model.
 
 ## AGLS
 
